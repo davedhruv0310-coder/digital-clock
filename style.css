@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+}
+
+
+.clock-box {
+    border: 8px solid lime;
+    border-radius: 20px;
+    padding: 40px 80px;
+    box-shadow: 0 0 20px lime;
+}
+
+#time {
+    color: lime;
+    font-size: 80px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#day {
+    color: lime;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+}
